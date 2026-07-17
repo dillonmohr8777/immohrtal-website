@@ -2,6 +2,8 @@
 
 Public design preview: the site source and approved artwork are included for review, but unreleased audio is intentionally excluded. Track audio can be added later when it is cleared for publication.
 
+Live preview: https://immohrtal-website.netlify.app
+
 Official artist site for **IMMOHRTAL**. One page, six sections, and a
 WebGL "spine" you ride down as you scroll — the same engine as the
 Mohr Media site, re-themed to the album world: white paper background,
