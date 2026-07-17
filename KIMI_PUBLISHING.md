@@ -11,3 +11,5 @@ For future edits:
 5. Return the live preview link after pushing: `https://immohrtal-website.netlify.app`
 
 Use GitHub integration with write access to this repository only. Do not request or paste a personal access token into chat.
+
+Automatic preview deployment is connected to pushes on `main`.
