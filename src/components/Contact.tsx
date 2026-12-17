@@ -24,9 +24,6 @@ export function Contact() {
         <a className="btn btn-chrome" href={`mailto:${contact.bookingEmail}`}>
           {contact.bookingEmail}
         </a>
-        <a className="btn btn-ghost" href={contact.phoneHref}>
-          {contact.phone}
-        </a>
       </div>
 
       <form
